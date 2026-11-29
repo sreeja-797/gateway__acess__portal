@@ -176,5 +176,3 @@ GateKeeper includes a transparent, **rule-based** security intelligence module (
 
 This repository (`https://github.com/sreeja-797/gateway__acess__portal`) is maintained by **Sreeja (`sreeja-797`)**.
 
-It originates from the collaborative **GateKeeper Access Portal** project developed with **Mohith Malla (`MohithMalla`)** and collaborators at:
-- Original collaborative repository: https://github.com/MohithMalla/gatekeeper-access-portal
